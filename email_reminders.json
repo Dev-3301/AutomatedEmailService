@@ -1,0 +1,32 @@
+[
+    {
+        "Recepient": "ex1@gmail.com",
+        "Subject": "Reminder from Taskly",
+        "Body": "Hello, This is reminder to remind you that you have 4 tasks due today. Thank you, Taskly Team.",
+        "ScheduledDate": "2025-10-18T18:00:00",
+        "status": "DEFAULT"
+    },
+    {
+        "Recepient": "ex2@uno.edu",
+        "Subject": "Reminder from Taskly",
+        "Body": "Hello, This is reminder to remind you that you have 4 tasks due today. Thank you, Taskly Team.",
+        "ScheduledDate": "2025-10-18T18:00:00",
+        "status": "DEFAULT"
+    },
+    {
+        "Recepient": "ex3@outlook.com",
+        "Subject": "Reminder from Taskly",
+        "Body": "Hello, This is reminder to remind you that you have 4 tasks due today. Thank you, Taskly Team.",
+        "ScheduledDate": "2025-10-25T18:00:00",
+        "status": "DEFAULT"
+
+    },
+    {
+        "Recepient": "ex4@icloud.com",
+        "Subject": "Reminder from Taskly",
+        "Body": "Hello, This is reminder to remind you that you have 4 tasks due today. Thank you, Taskly Team.",
+        "ScheduledDate": "2025-10-25T18:00:00",
+        "status": "DEFAULT"
+    }
+]
+
